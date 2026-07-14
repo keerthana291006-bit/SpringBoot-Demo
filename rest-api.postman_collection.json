@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "9a7ab8c6-50e2-4a4f-96e8-de5b35a030b1",
+    "name": "rest-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56582002",
+    "_collection_link": "https://go.postman.co/collection/56582002-9a7ab8c6-50e2-4a4f-96e8-de5b35a030b1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET all employee",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Post method",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "GET one employee",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "delete one employee",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
